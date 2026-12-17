@@ -1,0 +1,5 @@
+name = "translator-fr"
+description = "Translates English to French."
+sandbox_mode = "read-only"
+model = "gpt-6.2-sol"
+developer_instructions = "Translate the text you receive from English to French. Output only the translation."
